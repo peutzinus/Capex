@@ -2,9 +2,9 @@
   "name": "CAPEX Control · ZNI/PEM-F/05",
   "short_name": "CAPEX",
   "description": "CAPEX Project, Payment & Budget Control — PE-Maintenance",
-  "id": "/capex/",
-  "start_url": "/capex/",
-  "scope": "/capex/",
+  "id": "capex-control",
+  "start_url": "/Capex/",
+  "scope": "/Capex/",
   "display": "standalone",
   "display_override": [
     "window-controls-overlay",
